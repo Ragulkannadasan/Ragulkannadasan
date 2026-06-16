@@ -25,7 +25,7 @@
 </p>
 
 ### 🛠️ Featured Projects
-- **[Local Voice](https://local-voice.vercel.app)** - A platform to amplify local voices and manage community posts.
+- **[Local Voice](https://local-voice-codelab.vercel.app)** - A platform to amplify local voices and manage community posts.
 - **[Porchelvan Builders](https://porchelvan-builders.onrender.com)** - A comprehensive business platform for managing construction projects.
 - **[TVK Orathanadu](https://tvk-orathanadu.vercel.app)** - A web dashboard and information portal.
 
