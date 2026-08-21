@@ -47,6 +47,6 @@
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RagulKannadasan&show_icons=true&theme=radical"
+  <img src="https://github-readme-stats.vercel.app/api?username=RagulKannadasan&show_icons=true&theme=radical" alt="Ragul's GitHub Stats0"/>
   <img src="https://ragulkannadasan.github.io/ragulkannadasan&show_icons=true&hide_border=true&theme=transparent" alt="Ragul's GitHub Stats" />
 </p>
